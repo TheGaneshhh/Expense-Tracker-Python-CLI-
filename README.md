@@ -12,4 +12,3 @@ A simple command-line Expense Tracker built with Python. Track your daily expens
 6. 🛡️ Basic error handling (invalid inputs, empty lists, etc.)
 
 
-Sample usage will be uploaded on X(formerly twitter) Soon!!!!
